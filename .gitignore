@@ -1,0 +1,22 @@
+# Environment variables
+.env
+.env.*
+
+# Node dependencies
+**/node_modules/
+**/dist/
+**/.vercel/
+
+# Python virtual environment & cache
+venv/
+.venv/
+ENV/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+.Python
+
+# OS generated files
+.DS_Store
+Thumbs.db
